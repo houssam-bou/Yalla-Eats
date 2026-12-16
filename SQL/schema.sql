@@ -8,6 +8,7 @@ docker exec -it houssam_container psql -U postgres
 
 CREATE TYPE type_cuisine_enum AS ENUM ('marocaine','italienne','street_food','healthy','dessert');
 
+
 CREATE TABLE restaurants (
     id SERIAL PRIMARY KEY,
     nom VARCHAR(50) NOT NULL,
@@ -32,3 +33,4 @@ CREATE TABLE plats (
         FOREIGN KEY (restaurant_id)
         REFERENCES restaurants(id)
 );
+
