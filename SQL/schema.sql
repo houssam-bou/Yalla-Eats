@@ -34,4 +34,3 @@ CREATE TABLE plats (
         REFERENCES restaurants(id)
 );
 
-
