@@ -27,3 +27,12 @@ INSERT INTO plats
 ('hawaii', 'Boisson', 10, 1, 500, 15,'2026-12-16', 4),
 ('glasse_chocolat', 'Dessert', 10, 5, 850, 5,'2026-12-16', 5),
 ('glasse_vanilla', 'Dessert', 10, 5, 850, 5,'2026-12-16', 5);
+
+-- UPDATE --
+UPDATE plats
+SET nombre_commandes = nombre_commandes + 1
+WHERE id = 1;
+
+-- DELETE --
+DELETE FROM plats
+WHERE id = 20;
