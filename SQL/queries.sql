@@ -77,3 +77,29 @@ FROM plats
 ORDER BY date_ajout DESC
 LIMIT 10;
 
+-- clalculer total de plats.
+SELECT COUNT(*) AS total_plats
+FROM plats;
+
+
+--Calculer le prix moyen avec 2 décimales.
+SELECT ROUND(AVG(prix), 2) AS prix_moyen
+FROM plats;
+
+--Afficher le prix minimum et maximum.
+SELECT
+    MIN(prix) AS prix_minimum,
+    MAX(prix) AS prix_maximum
+FROM plats;
+
+--Calculer le nombre total de commandes.
+
+SELECT SUM(nombre_commandes) AS total_commandes
+FROM plats;
+
+
+--Compter les plats du restaurant n°1.
+
+SELECT COUNT(*) AS total_plats
+FROM plats
+WHERE restaurant_id = 1;
